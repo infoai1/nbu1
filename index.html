@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- This meta tag is essential for mobile-friendliness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile-Friendly Iframe</title>
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* This ensures the html and body elements fill the entire screen, 
+          which allows the iframe to also fill the screen.
+          overflow: hidden prevents scrolling on the main page.
+        */
+        html, body {
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900">
+    <!-- 
+      This iframe is styled with Tailwind classes to be mobile-friendly.
+      - w-full: Sets width to 100%
+      - h-full: Sets height to 100% (of the body)
+      - border-none: Removes the default border (replaces frameborder="0")
+    -->
+    <iframe 
+        src="https://ragflow1-u55154.vm.elestio.app/agent/share?shared_id=8a320578942b11f095b30242ac130008&from=agent&auth=I5YmFlMjdhOTE0YjExZjA5Nzk4MDI0Mm&visible_avatar=1" 
+        class="w-full h-full border-none" 
+        title="Shared Agent">
+    </iframe>
+</body>
+</html>
